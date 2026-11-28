@@ -6,6 +6,7 @@ Filepath of every file in the project. Update whenever a file is added, removed,
 - .gitignore
 - CLAUDE.md
 - Completed-Tasks.txt
+- DEVELOPMENT.md
 - DIRECTORY.md
 - README.md
 - TESTING.md
