@@ -3,6 +3,7 @@
 import { fbm, hash2, mulberry32 } from './noise.js';
 import { clamp01, sstep, frac } from './math.js';
 import { Maps, finalize, arrToCanvas, canvasTexture } from './texture-core.js';
+import { winLightTexture } from './window-interiors.js';
 
 // ---------------------------------------------------------------- concrete
 export function genConcrete(S, aniso, seed = 3) {
@@ -210,7 +211,26 @@ export function genFacade(S, aniso, seed = 41) {
       m.put(i, r, g, b, rough, h);
     }
   }
-  return finalize(m, 2.5, aniso);
+  const res = finalize(m, 2.5, aniso);
+  res.winLight = winLightTexture(facadeLights(seed, cols, rows));
+  return res;
+}
+
+// Each facade window's light colour (sRGB bytes, a = 255 when lit), for the interior-mapping shader.
+// Uses the same hashes as the painted windows above, so lit panes match.
+function facadeLights(seed, cols, rows) {
+  const PAL = [[1.0, 0.72, 0.42], [0.55, 0.8, 1.0], [0.95, 0.4, 0.9], [0.6, 1.0, 0.8]];
+  const data = new Uint8Array(cols * rows * 4);
+  for (let ri = 0; ri < rows; ri++) {
+    for (let ci = 0; ci < cols; ci++) {
+      if (hash2(ci, ri, seed * 13 + 777) >= 0.3) continue;
+      const t = hash2(ci, ri, seed + 5);
+      const c = PAL[t < 0.55 ? 0 : t < 0.8 ? 1 : t < 0.92 ? 2 : 3];
+      const k = (0.75 + 0.25 * hash2(ci, ri, seed + 9)) * 255;
+      data.set([c[0] * k, c[1] * k, c[2] * k, 255], (ri * cols + ci) * 4);
+    }
+  }
+  return data;
 }
 
 // ------------------------------------------------------------ steam grate

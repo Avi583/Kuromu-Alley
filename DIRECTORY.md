@@ -72,6 +72,7 @@ Filepath of every file in the project. Update whenever a file is added, removed,
 - src/ui-bag.js
 - src/ui.js
 - src/vending.js
+- src/window-interiors.js
 
 ## scripts/
 - scripts/update-directory.js

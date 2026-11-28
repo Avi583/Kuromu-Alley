@@ -106,6 +106,11 @@ A100 [Sonnet | Risk 1/5] Watch the A99 walk and run on a real GPU in third perso
 A104 [Sonnet | Risk 1/5] Look at the inventory panel (I or the BAG button) on a real phone and desktop: the 4-wide grid at phone width, the flavour stripe on cans, the BAG button glow on a pick-up, and the BAG FULL prompt once all 12 slots hold different items. Only run in a headless browser.
 A107 [Sonnet | Risk 1/5] Look at the controls key (top-right keymap under the HUD buttons, toggled with H, and the list in the pause menu) in the browser on desktop and short screens. Never seen, only covered by the existing tests passing. Check the card doesn't crowd the BAG button or the inventory panel. H also isn't remembered across a graphics reload the way mute and view are, and there's no browser test that H toggles it.
 A111 [Sonnet | Risk 1/5] Watch the A84 can pick-up on a real GPU in both views, and listen to the A101 sip and bite sounds on speakers. Only seen in a few stills on Low with software rendering. Check the crouch (PICK_DROP 0.45, PICK_LEAN 0.8 in character.js) doesn't put the knees through the machine or the boots through the ground, that the glove meets the can in the bin, that the can sits in the glove rather than through it (hold() in character.js), and that in first person the glove and can come up from below the view (PICK_EYE, PICK_DIP, and the look turning to the bin in main.js). Also try the bag's number keys and tapping a slot on a phone.
+A114 [Sonnet | Risk 1/5] Walk past the interior-mapped upper windows (window-interiors.js) on a real GPU and run npm run perf: only seen
+    in stills under software rendering. Check room brightness against the neon after bloom, the TV flicker, and that rooms don't shimmer at a distance.
+A115 [Opus | Risk 3/5] Interior mapping on the skyline towers (mats.tower) too, maybe only on High/Ultra. They still show the flat painted windows.
+A116 [Sonnet | Risk 2/5] More room types in the window atlas (bathroom, office, empty room with boxes) and a second mid-room cutout layer,
+    e.g. a cat on the sill or a person further back, so the same room repeats less often. Atlas is 4 wide, so grow it to 8 columns.
 
 S. SEO
 ------

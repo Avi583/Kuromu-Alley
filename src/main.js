@@ -228,6 +228,7 @@ async function init() {
     snow.update(t, camera, size.y);
     steam.update(t);
     ground.uniforms.uTime.value = t;
+    mats.facade.userData.uniforms.uTime.value = t;
     refl.update(renderer, scene, camera, unreflected);
     post.render(t);
     bench?.end();

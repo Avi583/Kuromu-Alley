@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { applyInteriorMapping } from './window-interiors.js';
 
 const V2 = (a) => new THREE.Vector2(a, a);
 
@@ -17,6 +18,7 @@ export function createMaterials(tx) {
     emissiveMap: tx.facade.emissiveMap, emissive: 0xffffff, emissiveIntensity: 1.6,
     roughness: 1, color: 0xa4a8b6, normalScale: V2(1.2),
   });
+  applyInteriorMapping(m.facade, tx.facade.winLight, tx.roomAtlas);
   m.tower = std({
     map: tx.facade.map, emissiveMap: tx.facade.emissiveMap, emissive: 0xffffff,
     emissiveIntensity: 5, roughness: 0.7, color: 0x4a4c58,

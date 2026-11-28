@@ -8,9 +8,10 @@ import { SIGN_SPECS } from '../src/sign-specs.js';
 const SIZES = { groundTex: 64, wallTex: 64, facadeTex: 64 };
 const SIGN_PPM = 64;
 
+// Takes a canvas, or a DataTexture's image ({ data, width, height }).
 async function hashCanvas(canvas) {
   const { width, height } = canvas;
-  const { data } = canvas.getContext('2d').getImageData(0, 0, width, height);
+  const data = canvas.data ?? canvas.getContext('2d').getImageData(0, 0, width, height).data;
   const digest = await crypto.subtle.digest('SHA-256', data);
   const hex = [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('');
   return `${width}x${height} ${hex.slice(0, 16)}`;

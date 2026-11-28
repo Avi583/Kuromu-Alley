@@ -6,6 +6,7 @@ import { genConcrete, genBrick, genShutter, genAsphalt, genMetal, genFacade, gen
 import { genACFront, genACDrip, genBootPrint, genVendingHeader, genVendingPanel, genVendingPrice, genNoEntry, genCanLabels, genAd, genHoloText } from './canvas-art.js';
 import { genGraffiti } from './graffiti-art.js';
 import { genShopPrice, genBarMenu, genShopInterior, genNoren } from './shop-art.js';
+import { genRoomAtlas } from './window-interiors.js';
 import { ART_TEXT } from './art-text.js';
 import { FOOD, yen } from './items.js';
 
@@ -19,6 +20,7 @@ export async function generateTextures(Q, aniso, progress) {
     ['brick', () => genBrick(Q.wallTex, aniso)],
     ['shutter', () => genShutter(Q.wallTex, aniso)],
     ['facade', () => genFacade(Q.facadeTex, aniso)],
+    ['roomAtlas', () => genRoomAtlas(aniso)],
     ['metal', () => genMetal(512, aniso)],
     ['grate', () => genGrate(256, aniso)],
     ['wood', () => genWood(256, aniso)],

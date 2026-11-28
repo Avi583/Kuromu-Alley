@@ -15,6 +15,8 @@
   "facade.roughnessMap": "64x64 89a96f69b8f5e53a",
   "facade.normalMap": "64x64 d8a9ad0a6ec90896",
   "facade.emissiveMap": "64x64 ee631d27b94af28a",
+  "facade.winLight": "4x4 8dcd31f71ef6457a",
+  "roomAtlas": "1024x768 5a93889f198997b5",
   "metal.map": "512x512 b3fd2daeb3c50988",
   "metal.roughnessMap": "512x512 4b5667236e048092",
   "metal.normalMap": "512x512 52e0f9d87c4c9b91",
