@@ -120,8 +120,8 @@ Filepath of every file in the project. Update whenever a file is added, removed,
 ## docs/ (deployed build output)
 - docs/.nojekyll
 - docs/apple-touch-icon.png
-- docs/assets/index-B79K7iRJ.js
 - docs/assets/index-BN54_6YP.css
+- docs/assets/index-Ia_r8srh.js
 - docs/favicon.svg
 - docs/icon-192.png
 - docs/icon-512.png
