@@ -3,10 +3,48 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-    <title>Neon Alley</title>
-    <meta name="description" content="A walkable cyberpunk alley at night: neon signs, snow, steam and wet reflections, rendered live in your browser." />
+    <title>Kurōmu Alley: Cyberpunk 3D Walking Game in Your Browser</title>
+    <meta name="description" content="Kurōmu Alley is a free 3D cyberpunk walking game you play in your browser. Explore a snowy neon alley at night, grab a drink and visit the food stalls. Nothing to install." />
     <meta name="theme-color" content="#0a0812" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0812'/%3E%3Cpath d='M18 46V18l28 28V18' fill='none' stroke='%23ff3fa4' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="canonical" href="https://avi583.github.io/Kuromu-Alley/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kurōmu Alley" />
+    <meta property="og:title" content="Kurōmu Alley: Cyberpunk 3D Walking Game" />
+    <meta property="og:description" content="Walk a snowy neon alley at night in your browser. Free, nothing to install, works on desktop and mobile." />
+    <meta property="og:url" content="https://avi583.github.io/Kuromu-Alley/" />
+    <meta property="og:image" content="https://avi583.github.io/Kuromu-Alley/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A snowy cyberpunk alley at night lit by pink and cyan neon signs" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kurōmu Alley: Cyberpunk 3D Walking Game" />
+    <meta name="twitter:description" content="Walk a snowy neon alley at night in your browser. Free, nothing to install." />
+    <meta name="twitter:image" content="https://avi583.github.io/Kuromu-Alley/og.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Kurōmu Alley",
+        "alternateName": "Kuromu Alley",
+        "description": "A free 3D cyberpunk walking game in the browser: a snowy alley at night with neon signs, steam, puddle reflections, food stalls and a vending machine.",
+        "url": "https://avi583.github.io/Kuromu-Alley/",
+        "image": "https://avi583.github.io/Kuromu-Alley/og.jpg",
+        "genre": ["Walking simulator", "Exploration"],
+        "gamePlatform": ["Web browser", "Desktop", "Mobile"],
+        "applicationCategory": "Game",
+        "operatingSystem": "Any",
+        "playMode": "SinglePlayer",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Avi583", "url": "https://github.com/Avi583" }
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Noto+Sans+JP:wght@700;900&family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
@@ -14,10 +52,23 @@
   <body>
     <div id="app"></div>
 
+    <noscript>
+      <div style="position:fixed;inset:0;z-index:100;overflow:auto;padding:40px 16px;background:#0a0812;color:#e8e6f0;font:16px/1.6 sans-serif;text-align:center">
+        <h1>Kurōmu Alley</h1>
+        <p>Kurōmu Alley is a free 3D cyberpunk walking game that runs in your browser. Take a walk down a back alley on a
+          snowy night: neon signs flicker and buzz overhead, puddles mirror the lights, steam rolls out of the street grates
+          and the city hums in the distance.</p>
+        <p>Explore in first or third person, visit the fish market, onigiri, sushi and ramen stalls, get a drink from the
+          vending machine and carry what you collect in your bag. Works on desktop (keyboard and mouse) and on phones and
+          tablets (touch).</p>
+        <p><strong>JavaScript and WebGL are needed to play.</strong> Turn on JavaScript and reload this page.</p>
+      </div>
+    </noscript>
+
     <div id="title" class="overlay">
       <div class="panel">
-        <div class="kicker">ネオン路地 <span>·</span> DISTRICT 07 <span>·</span> 02:14 AM</div>
-        <h1 class="logo"><span class="a">NEON</span><span class="b">ALLEY</span></h1>
+        <div class="kicker">クローム路地 <span>·</span> DISTRICT 07 <span>·</span> 02:14 AM</div>
+        <h1 class="logo" aria-label="Kurōmu Alley"><span class="a" aria-hidden="true">KUR<span class="mac">O</span>MU</span><span class="b" aria-hidden="true">ALLEY</span></h1>
         <p class="tag">A walkable alley in a city that never sleeps. Snow, steam, and a few thousand watts of neon.</p>
         <div class="row">
           <span class="label">Graphics</span>

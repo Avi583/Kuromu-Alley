@@ -20,8 +20,8 @@ export default defineConfig({
     },
     // The real build, served under a subpath like GitHub Pages, so a wrong asset base path 404s.
     {
-      command: `npx vite build --logLevel warn --emptyOutDir --outDir ${BUILD_DIR} && npx vite preview --outDir ${BUILD_DIR} --base /Neon-Alley/ --port ${BUILD_PORT} --strictPort`,
-      url: `http://localhost:${BUILD_PORT}/Neon-Alley/`,
+      command: `npx vite build --logLevel warn --emptyOutDir --outDir ${BUILD_DIR} && npx vite preview --outDir ${BUILD_DIR} --base /Kuromu-Alley/ --port ${BUILD_PORT} --strictPort`,
+      url: `http://localhost:${BUILD_PORT}/Kuromu-Alley/`,
       timeout: 120_000,
     },
   ],

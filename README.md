@@ -1,10 +1,10 @@
-# Neon Alley
+# Kurōmu Alley
 
 Take a walk down a cyberpunk back alley on a snowy night. Neon signs flicker
 and buzz overhead, puddles mirror the lights, steam rolls out of the street
 grates and the city hums in the distance.
 
-### ▶ [Play now in your browser](https://avi583.github.io/Neon-Alley/)
+### ▶ [Play now in your browser](https://avi583.github.io/Kuromu-Alley/)
 
 It's free, there's nothing to install, and it works on desktop and mobile.
 

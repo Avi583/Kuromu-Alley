@@ -1,4 +1,4 @@
-Completed Tasks
+﻿Completed Tasks
 ===============
 Finished work moved from To-Do-List.txt, newest first.
 
@@ -170,3 +170,14 @@ G23 [Sonnet | Risk 1/5] smoke.pw.js: each preset must show a brightness range ab
 G24 [Sonnet | Risk 1/5] game-page.js: answers Google Fonts locally. Confirmed by blocking outside DNS: passes with the stub and fails on the fonts request without it. The tests no longer notice if the real fonts stop working.
 G25 [Sonnet | Risk 2/5] textures-page.js: hashes 28 sign canvases, with system fonts rather than web fonts. The 52 existing hashes were unchanged, and changing one sign colour fails the test.
 G26 [Sonnet | Risk 1/5] tests/audio.pw.js: every sound in a real AudioContext when fresh, muted, unmuted and resumed, and with no audio started. A bad start offset is reported by sound name. Says nothing about how they sound.
+
+S. SEO and the Kurōmu Alley rename
+----------------------------------
+R1 [Sonnet | Risk 1/5] Renamed Neon Alley to Kurōmu Alley: title, logo, the kicker (クローム路地), README, DEVELOPMENT, package name, and the Playwright build subpath (/Kuromu-Alley/, for the GitHub repo rename). Monoton has no Ō, so style.css .logo .mac draws the macron over a plain O in the font's triple-line style; the h1 carries aria-label "Kurōmu Alley". Checked at 1200x630, 390x844 and 844x390.
+S1 [Sonnet | Risk 1/5] index.html: canonical link to https://avi583.github.io/Kuromu-Alley/, so the ?q=/x/z/yaw/view share URLs fold into one page.
+S2 [Sonnet | Risk 1/5] index.html: Open Graph and Twitter card tags. public/og.jpg (1200x630) is the title screen on High, taken with Playwright under software rendering.
+S3 [Sonnet | Risk 1/5] index.html: title "Kurōmu Alley: Cyberpunk 3D Walking Game in Your Browser" and a meta description with free, 3D, cyberpunk and browser.
+S4 [Sonnet | Risk 1/5] index.html: JSON-LD VideoGame (free offer, web platform, author Avi583).
+S5 [Sonnet | Risk 1/5] public/favicon.svg (now a K), apple-touch-icon.png (180), icon-192.png, icon-512.png and site.webmanifest. The PNGs are rendered from favicon.svg; re-render them if it changes.
+S6 [Sonnet | Risk 1/5] index.html: a <noscript> screen with a description of the game, styled inline since style.css loads through JS.
+S7 [Sonnet | Risk 1/5] public/sitemap.xml with the one URL. Still to do by hand: submit it in Google Search Console and Bing Webmaster Tools once the repo is renamed.

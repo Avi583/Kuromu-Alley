@@ -73,6 +73,20 @@ html, body {
   text-shadow: 0 0 6px var(--pink), 0 0 22px var(--pink), 0 0 60px rgba(255, 63, 164, 0.7);
   animation: buzz 7s infinite;
 }
+/* Monoton has no Ō, so the macron is drawn over a plain O in the font's triple-line style. */
+.logo .a { padding-top: 0.14em; white-space: nowrap; }
+.logo .mac { position: relative; display: inline-block; }
+.logo .mac::before {
+  content: '';
+  position: absolute;
+  left: 16%;
+  right: 16%;
+  top: -0.13em;
+  height: 0.105em;
+  border-radius: 0.05em;
+  background: repeating-linear-gradient(to bottom, currentColor 0 0.017em, transparent 0.017em 0.044em);
+  filter: drop-shadow(0 0 4px var(--pink)) drop-shadow(0 0 14px var(--pink));
+}
 .logo .b {
   color: #d6faff;
   text-shadow: 0 0 6px var(--cyan), 0 0 22px var(--cyan), 0 0 60px rgba(56, 232, 255, 0.6);

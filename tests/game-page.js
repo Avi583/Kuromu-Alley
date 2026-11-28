@@ -1,7 +1,7 @@
 // Shared by the browser tests that run the built game (see playwright.config.js).
 import { expect } from '@playwright/test';
 
-const GAME_URL = 'http://localhost:5200/Neon-Alley/';
+const GAME_URL = 'http://localhost:5200/Kuromu-Alley/';
 export const LOAD_TIMEOUT = 180_000; // Ultra's textures take a while under software rendering
 
 // Collects page errors, console errors (which include shader compile errors) and

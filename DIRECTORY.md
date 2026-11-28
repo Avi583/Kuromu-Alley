@@ -108,9 +108,23 @@ Filepath of every file in the project. Update whenever a file is added, removed,
 
 ## public/
 - public/.nojekyll
+- public/apple-touch-icon.png
+- public/favicon.svg
+- public/icon-192.png
+- public/icon-512.png
+- public/og.jpg
+- public/site.webmanifest
+- public/sitemap.xml
 
 ## docs/ (deployed build output)
 - docs/.nojekyll
-- docs/assets/index-CbfeeeWg.css
-- docs/assets/index-D7T2I58R.js
+- docs/apple-touch-icon.png
+- docs/assets/index-B79K7iRJ.js
+- docs/assets/index-BN54_6YP.css
+- docs/favicon.svg
+- docs/icon-192.png
+- docs/icon-512.png
 - docs/index.html
+- docs/og.jpg
+- docs/site.webmanifest
+- docs/sitemap.xml

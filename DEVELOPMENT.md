@@ -1,4 +1,4 @@
-# Neon Alley — Developer Guide
+# Kurōmu Alley — Developer Guide
 
 Notes for working on the code. For how to play, see [README.md](README.md).
 
